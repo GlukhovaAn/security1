@@ -150,4 +150,5 @@ app.post("/reset-password", async (req, res) => {
   user.resetTokenExpiry = null;
 
   res.json({ message: "Password reset successful" });
-});
+})
+// новый коментарий 
